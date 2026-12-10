@@ -1,0 +1,6 @@
+{
+  "name": "Noor Prayer",
+  "description": "Islamic prayer times, automatic short Adhan alarm, pre-prayer Hadith reminders, Qibla compass, Quran & Islamic companion built for Android (Kotlin + Jetpack Compose) with shared iOS-ready architecture.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

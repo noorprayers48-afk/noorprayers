@@ -1,0 +1,4 @@
+-keep class com.noorprayer.shared.** { *; }
+-keep class com.noorprayer.android.alarm.** { *; }
+-keep class com.noorprayer.android.audio.** { *; }
+-keep class com.noorprayer.android.widget.** { *; }

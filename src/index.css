@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", "Noto Sans Bengali", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, sans-serif;
+    --font-arabic: "Amiri", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Islamic 8-point geometric lattice pattern */
+.islamic-lattice-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B68A28' stroke-opacity='0.09' stroke-width='1'%3E%3Cpolygon points='40,6 49,25 70,25 54,39 60,59 40,48 20,59 26,39 10,25 31,25'/%3E%3Ccircle cx='40' cy='40' r='11'/%3E%3C/g%3E%3C/svg%3E");
+}

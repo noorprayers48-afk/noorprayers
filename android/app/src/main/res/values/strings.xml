@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Noor Prayer</string>
+    <string name="widget_description">Displays next prayer countdown, location, and five daily prayer times.</string>
+</resources>
